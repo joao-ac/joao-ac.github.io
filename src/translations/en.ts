@@ -48,7 +48,7 @@ export const en = {
       highlight: "Automation & Integrations",
       b1: "Built Python automation tools and cross-department system integrations connecting IT, journalism, and commercial/advertising workflows.",
       b2: "Developed and maintained internal JavaScript web portals to streamline repetitive operational processes.",
-      b3: "Designed a real-time monitoring and telemetry system with C++ (Arduino) and MySQL for persistent operational data storage, alongside tier-3 support for live broadcast systems.",
+      b3: "Designed a real-time monitoring and telemetry system with C++ (Arduino) and MySQL for persistent operational data storage, alongside advanced technical support for live broadcast systems.",
     },
     grpcomOps: {
       role: "Broadcast Systems Operator",
