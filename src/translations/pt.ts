@@ -1,102 +1,145 @@
 export const pt = {
   navigation: {
-    about: "Sobre mim",
-    education: "Formação",
-    courses: "Cursos & Certificados",
-    languages: "Idiomas",
-    skills: "Habilidades",
+    experience: "Experiência",
     projects: "Projetos",
-    contact: "Contato"
+    stack: "Stack",
+    credentials: "Formação",
+    contact: "Contato",
   },
-  about: {
-    title: "Sobre mim",
-    description: "Sou desenvolvedor com foco em Java + Spring Boot no backend e experiência em React, Next.js e TypeScript no frontend. Tenho sólida base em MySQL para modelagem e manipulação de dados, o que me permite construir soluções completas e integradas. Fluente em inglês, atuo com metodologias ágeis e valorizo a comunicação clara e colaborativa no trabalho em equipe. Busco constantemente aprender e aplicar boas práticas de desenvolvimento para entregar projetos eficientes e de qualidade."
+  hero: {
+    status: "Disponível para vagas remotas · Brasil (UTC-3)",
+    role: "Engenheiro de Software",
+    headline: "Construindo aplicações web escaláveis, plataformas de DataViz e automações com IA.",
+    description:
+      "Atuo com React, TypeScript, Python e Node.js — combinando engenharia full-stack, fluxos agênticos com IA (Claude Code & MCP) e analytics voltado ao negócio (Qlik Sense) para transformar regras operacionais complexas em software em produção.",
+    ctaContact: "Entrar em Contato",
+    ctaProjects: "Ver Projetos",
   },
-  education: {
-    title: "Formação",
-    graduation: "Conclusão: Dez/2025",
-    description: {
-      uninter: "Cursando Análise e Desenvolvimento de Sistemas, com foco em desenvolvimento de software, estruturas de dados e tecnologias web modernas. Expandindo minhas habilidades em programação e design de sistemas.",
-      nlwAI: "Participei do programa NLW AI, onde desenvolvi uma aplicação para resumir vídeos do YouTube Shorts usando modelos de inteligência artificial, aprimorando minhas habilidades em React, Node.js e integração com IA.",
-      hardwareBasics: "Completei o curso de Fundamentos de Hardware, cobrindo conceitos básicos de componentes de hardware, solução de problemas e manutenção de sistemas, proporcionando uma base sólida em hardware de computadores.",
-      dataScience: "No curso de Introdução à Ciência de Dados, aprendi os fundamentos da ciência e análise de dados, explorando como o aprendizado de máquina influencia áreas como negócios, saúde e educação. Adquiri habilidades em extrair insights para tomada de decisões baseada em dados, um ativo valioso no mercado de trabalho atual.",
-      pythonEssentials: "Completei um curso introdutório da Cisco e OpenEDG Python Institute, onde aprendi os fundamentos da programação, dominei a sintaxe e semântica do Python e ganhei experiência prática resolvendo desafios de codificação usando a Biblioteca Padrão do Python.",
-      looker: "Curso de Looker e LookML, do básico ao avançado, passando por interface, edição de looks, construção de dashboards, criação de dimensões personalizadas, views, uso de explore e ambiente de desenvolvimento.",
-      nlwConnect: "Participei do programa NLW Connect, onde desenvolvi um sistema de inscrição e indicação de eventos, com operações CRUD. Durante este curso, tive a oportunidade de melhorar minhas habilidades em Java e me familiarizar com o framework Spring Boot."
-    }
+  metrics: {
+    deliveryValue: "50%",
+    deliveryLabel: "Entregas Mais Rápidas",
+    deliverySub: "Com fluxos agênticos de IA e MCP",
+    experienceValue: "5+ anos",
+    experienceLabel: "Tecnologia & Engenharia",
+    experienceSub: "Software, automação e sistemas críticos",
+    englishValue: "C2",
+    englishLabel: "Inglês Fluente",
+    englishSub: "Certificado EF SET (81/100)",
   },
-  courses: {
-    title: "Cursos & Certificados",
-    description: {
-      nlwAI: "Participei do programa NLW AI, onde desenvolvi uma aplicação para resumir vídeos do YouTube Shorts usando modelos de inteligência artificial, aprimorando minhas habilidades em React, Node.js e integração com IA.",
-      hardwareBasics: "Completei o curso de Fundamentos de Hardware, cobrindo conceitos básicos de componentes de hardware, solução de problemas e manutenção de sistemas, proporcionando uma base sólida em hardware de computadores.",
-      dataScience: "No curso de Introdução à Ciência de Dados, aprendi os fundamentos da ciência e análise de dados, explorando como o aprendizado de máquina influencia áreas como negócios, saúde e educação. Adquiri habilidades em extrair insights para tomada de decisões baseada em dados, um ativo valioso no mercado de trabalho atual.",
-      pythonEssentials: "Completei um curso introdutório da Cisco e OpenEDG Python Institute, onde aprendi os fundamentos da programação, dominei a sintaxe e semântica do Python e ganhei experiência prática resolvendo desafios de codificação usando a Biblioteca Padrão do Python.",
-      looker: "Curso de Looker e LookML, do básico ao avançado, passando por interface, edição de looks, construção de dashboards, criação de dimensões personalizadas, views, uso de explore e ambiente de desenvolvimento.",
-      nlwConnect: "Participei do programa NLW Connect, onde desenvolvi um sistema de inscrição e indicação de eventos, com operações CRUD. Durante este curso, tive a oportunidade de melhorar minhas habilidades em Java e me familiarizar com o framework Spring Boot.",
-      googleLooker: "Certificado Google Cloud - Analyze and Visualize Looker Data. Este certificado demonstra minha proficiência em análise e visualização de dados usando a plataforma Looker, incluindo criação de dashboards interativos, modelagem de dados com LookML e implementação de melhores práticas de visualização de dados."
-    }
+  experience: {
+    eyebrow: "Trajetória",
+    title: "Experiência",
+    subtitle: "Entregando aplicações web para clientes, fluxos de engenharia com IA e automações operacionais.",
+    cluster: {
+      role: "Engenheiro de Software",
+      company: "Cluster",
+      location: "Florianópolis, SC (Remoto)",
+      period: "Nov 2025 – Atual",
+      highlight: "50% mais agilidade",
+      b1: "Estruturei e implantei fluxos de AI-Driven Development e engenharia agêntica na equipe com Claude Code, Skills customizadas e servidores MCP conectados a bases e documentações internas — reduzindo o tempo de entrega em 50%.",
+      b2: "Atuação direta com stakeholders de negócio e dados na construção de portais públicos de DataViz escaláveis em React e TypeScript para grandes volumes de dados.",
+      b3: "Integração ponta a ponta entre interfaces customizadas, REST APIs e a plataforma Qlik Sense, transformando métricas complexas em painéis intuitivos.",
+    },
+    grpcomEng: {
+      role: "Engenheiro de Software",
+      company: "GRPCOM",
+      location: "Cascavel, PR",
+      period: "Dez 2023 – Mai 2025",
+      highlight: "Automação & Integrações",
+      b1: "Desenvolvi ferramentas de automação em Python e integrações entre sistemas conectando fluxos de TI, jornalismo e comercial/publicidade.",
+      b2: "Criei e mantive portais web internos em JavaScript para eliminar tarefas manuais repetitivas e centralizar processos operacionais.",
+      b3: "Projetei um sistema de monitoramento e telemetria em tempo real com C++ (Arduino) integrado a MySQL, além de suporte avançado para sistemas críticos de transmissão ao vivo.",
+    },
+    grpcomOps: {
+      role: "Operador de Sistemas de TV",
+      company: "GRPCOM",
+      location: "Cascavel, PR",
+      period: "Abr 2021 – Dez 2023",
+      highlight: "Operação Crítica",
+      b1: "Criei scripts em Bash para automatizar tarefas operacionais rotineiras e reduzir trabalho manual em transmissões de telejornais ao vivo.",
+      b2: "Atuei diretamente com equipes de jornalismo, publicidade e engenharia para resolução rápida de incidentes e alta disponibilidade.",
+    },
   },
   projects: {
-    title: "Projetos",
-    nlwConnect: {
-      title: "NLW Connect 2025",
-      description: "Sistema de registro de eventos desenvolvido durante um curso da Rocketseat, completo com operações CRUD."
+    eyebrow: "Trabalhos Selecionados",
+    title: "Projetos em Destaque",
+    subtitle: "Repositórios públicos demonstrando arquitetura frontend, dashboards analíticos, IA aplicada e APIs backend.",
+    liveDemo: "Demo ao Vivo",
+    sourceCode: "Código-Fonte",
+    featuredBadge: "Destaque · Online",
+    analytics: {
+      category: "Frontend · DataViz",
+      title: "Analytics Overview Dashboard",
+      description:
+        "Interface analítica responsiva construída com React 19, TypeScript, Tailwind CSS 4, Radix UI e ECharts. Inclui barra de filtros multisseleção, modo mobile, gráfico de evolução comparativa entre períodos e distribuição de usuários.",
     },
-    taskList: {
-      title: "Lista de Tarefas - Protótipo",
-      description: "Uma aplicação em desenvolvimento que permite aos usuários gerenciar suas tarefas de forma intuitiva. Com uma interface limpa e recursos práticos, a Lista de Tarefas facilita a organização do dia a dia."
-    },
-    portfolio: {
-      title: "Portfólio",
-      description: "Um portfólio dinâmico que apresenta meus projetos e habilidades em desenvolvimento web. Explore minhas criações e veja como aplico tecnologias modernas para resolver problemas do mundo real."
-    },
-    youtubeShorts: {
-      title: "Resumo de Vídeos do YouTube Shorts",
-      description: "Uma aplicação que usa inteligência artificial para fornecer resumos concisos de vídeos do YouTube Shorts. Perfeito para quem deseja captar informações-chave rapidamente sem assistir ao vídeo inteiro."
-    },
-    pygame: {
-      title: "Jogo com Pygame",
-      description: "Um jogo desenvolvido com Python e Pygame, demonstrando conceitos de programação orientada a objetos e manipulação de eventos. Inclui mecânicas de colisão, sistema de pontuação e efeitos visuais."
+    nlwAi: {
+      category: "Full-Stack · IA / NLP",
+      title: "Resumo de YouTube Shorts com IA",
+      description:
+        "Aplicação full-stack que transcreve áudio de vídeos YouTube Shorts e gera resumos concisos utilizando modelos locais de NLP (@xenova/transformers) com API em Node.js e Express.",
     },
     spark: {
-      title: "Trabalho com Spark",
-      description: "Projeto de análise de dados utilizando Apache Spark para processamento distribuído. Implementa transformações e análises em grandes conjuntos de dados, com visualização de resultados e otimização de performance."
-    }
+      category: "Engenharia de Dados · Docker",
+      title: "Pipeline Distribuído com Spark & HDFS",
+      description:
+        "Cluster conteinerizado de Apache Spark e Hadoop HDFS orquestrado com Docker Compose para ingestão, transformação e análise distribuída de grandes datasets em Python.",
+    },
+    sghss: {
+      category: "Backend · Segurança & RBAC",
+      title: "SGHSS — API de Gestão Hospitalar",
+      description:
+        "API RESTful em Java 21, Spring Boot 3, Spring Security e autenticação JWT com controle de acesso por papéis (Admin, Médico, Paciente), criptografia BCrypt e documentação OpenAPI/Swagger.",
+    },
+    crypto: {
+      category: "Backend · Modelagem Financeira",
+      title: "Crypto Wallet Manager API",
+      description:
+        "API REST multi-carteiras para registro de transações de compra e venda de criptoativos, cálculo automático de saldo, histórico completo e documentação Swagger com PostgreSQL.",
+    },
   },
-  theme: {
-    dark: "Escuro",
-    light: "Claro"
+  stack: {
+    eyebrow: "Competências",
+    title: "Stack Técnica",
+    subtitle: "Foco em entregas full-stack modernas, engenharia potencializada por IA e interfaces orientadas a dados.",
+    aiTitle: "IA, LLMs & Automação",
+    aiDesc: "Fluxos agênticos de engenharia, integrações de ferramentas e automação de processos.",
+    frontendTitle: "Frontend & DataViz",
+    frontendDesc: "Aplicações web de alta performance, design systems e visualização analítica.",
+    backendTitle: "Backend & Dados",
+    backendDesc: "APIs REST, modelagem relacional, pipelines de dados e integrações entre sistemas.",
+    toolingTitle: "Sistemas & Ferramentas",
+    toolingDesc: "Containers, automação em shell, versionamento e telemetria embarcada.",
+  },
+  credentials: {
+    eyebrow: "Formação",
+    title: "Educação, Certificações & Idiomas",
+    educationTitle: "Formação Acadêmica",
+    uninterDegree: "Tecnólogo em Análise e Desenvolvimento de Sistemas",
+    uninterSchool: "UNINTER · Brasil",
+    uninterPeriod: "Jul 2023 – Jan 2026 (Concluído)",
+    ceepDegree: "Técnico em Eletrônica",
+    ceepSchool: "CEEP · Brasil",
+    ceepPeriod: "Jan 2020 – Jun 2021",
+    certsTitle: "Certificações",
+    languagesTitle: "Idiomas",
+    ptName: "Português",
+    ptLevel: "Nativo",
+    enName: "Inglês",
+    enLevel: "C2 Proficiente · EF SET 81/100",
+    esName: "Espanhol",
+    esLevel: "Básico",
   },
   contact: {
-    title: "Entre em Contato",
-    subtitle: "Sinta-se à vontade para entrar em contato através de qualquer uma das plataformas abaixo:",
-    email: "joao.ac1406@gmail.com",
-    linkedin: "Perfil do LinkedIn",
-    github: "Perfil do GitHub",
-    phone: "+55 (45) 99985-1704"
-  },
-  languages: {
-    title: "Idiomas",
-    description: "Meus níveis de proficiência em idiomas",
-    portuguese: {
-      name: "Português",
-      level: "Nativo",
-      proficiency: 100
-    },
-    english: {
-      name: "Inglês",
-      level: "C2",
-      proficiency: 100
-    },
-    spanish: {
-      name: "Espanhol",
-      level: "A2",
-      proficiency: 20
-    }
+    eyebrow: "Vamos Conversar",
+    title: "Interessado em trabalharmos juntos?",
+    description:
+      "Disponível para oportunidades remotas como Software Engineer, Frontend/Full-Stack, DataViz ou Forward Deployed Engineer (Brasil ou Internacional).",
+    copyEmail: "Copiar Email",
+    copied: "Copiado!",
+    whatsapp: "WhatsApp",
   },
   footer: {
-    copyright: "© {year} João Antônio Correia. Todos os direitos reservados.",
-    credits: "Desenvolvido com ❤️ por João Antônio Correia."
-  }
-}; 
+    copyright: "© {year} João Antonio Correia. Desenvolvido com Next.js & TypeScript.",
+  },
+};

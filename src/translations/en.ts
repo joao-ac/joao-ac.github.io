@@ -1,102 +1,145 @@
 export const en = {
   navigation: {
-    about: "About me",
-    education: "Education",
-    courses: "Courses & Certificates",
-    languages: "Languages",
-    skills: "Skills",
+    experience: "Experience",
     projects: "Projects",
-    contact: "Contact"
+    stack: "Stack",
+    credentials: "Education",
+    contact: "Contact",
   },
-  about: {
-    title: "About me",
-    description: "I am a developer focused on Java + Spring Boot for backend, with experience in React, Next.js, and TypeScript for frontend development. I have a solid foundation in MySQL for data modeling and management, which allows me to build complete and integrated solutions. Fluent in English, I work with agile methodologies and value clear and collaborative communication within teams. I am constantly learning and applying best development practices to deliver efficient and high-quality projects."
+  hero: {
+    status: "Available for Remote Roles · Brazil (UTC-3)",
+    role: "Software Engineer",
+    headline: "Building scalable web apps, DataViz platforms & AI automation workflows.",
+    description:
+      "I specialize in React, TypeScript, Python, and Node.js — combining full-stack engineering with agentic AI workflows (Claude Code & MCP) and business-facing analytics (Qlik Sense) to turn complex operational rules into reliable production software.",
+    ctaContact: "Get in Touch",
+    ctaProjects: "View Projects",
   },
-  education: {
-    title: "Education",
-    graduation: "Graduation: Dec/2025",
-    description: {
-      uninter: "Pursuing a degree in Systems Analysis and Development, focusing on software development, data structures, and modern web technologies. Expanding my skills in programming and system design.",
-      nlwAI: "Participated in the NLW AI program, where I developed an application for summarizing YouTube Shorts videos using artificial intelligence models, enhancing my skills in React, Node.js, and AI integration.",
-      hardwareBasics: "Completed the Computer Hardware Basics course, covering fundamental concepts of hardware components, troubleshooting, and system maintenance, providing a solid foundation in computer hardware.",
-      dataScience: "In the Introduction to Data Science course, I learned the basics of data science and analysis, exploring how machine learning influences fields like business, healthcare, and education. I gained skills in deriving insights for data-driven decision-making, a valuable asset in today's job market.",
-      pythonEssentials: "Completed an introductory course by Cisco and OpenEDG Python Institute, where I learned the fundamentals of programming, mastered Python syntax and semantics, and gained hands-on experience solving coding challenges using the Python Standard Library.",
-      looker: "Looker and LookML course, from basic to advanced, going through interface, editing looks, building dashboards, creating custom dimensions, views, using explore and development environment.",
-      nlwConnect: "Participated in the NLW Connect program, where I developed an event subscription and indication system, with CRUD operations. During this course, i had the oportunity to improve my Java skills, and familiarize myself with the Spring Boot framework."
-    }
+  metrics: {
+    deliveryValue: "50%",
+    deliveryLabel: "Faster Project Delivery",
+    deliverySub: "Via AI-driven & MCP agentic workflows",
+    experienceValue: "5+ yrs",
+    experienceLabel: "Tech & Engineering",
+    experienceSub: "Software, automation & critical systems",
+    englishValue: "C2",
+    englishLabel: "English Proficient",
+    englishSub: "EF SET Certified (81/100)",
   },
-  courses: {
-    title: "Courses & Certificates",
-    description: {
-      nlwAI: "Participated in the NLW AI program, where I developed an application for summarizing YouTube Shorts videos using artificial intelligence models, enhancing my skills in React, Node.js, and AI integration.",
-      hardwareBasics: "Completed the Computer Hardware Basics course, covering fundamental concepts of hardware components, troubleshooting, and system maintenance, providing a solid foundation in computer hardware.",
-      dataScience: "In the Introduction to Data Science course, I learned the basics of data science and analysis, exploring how machine learning influences fields like business, healthcare, and education. I gained skills in deriving insights for data-driven decision-making, a valuable asset in today's job market.",
-      pythonEssentials: "Completed an introductory course by Cisco and OpenEDG Python Institute, where I learned the fundamentals of programming, mastered Python syntax and semantics, and gained hands-on experience solving coding challenges using the Python Standard Library.",
-      looker: "Looker and LookML course, from basic to advanced, going through interface, editing looks, building dashboards, creating custom dimensions, views, using explore and development environment.",
-      nlwConnect: "Participated in the NLW Connect program, where I developed an event subscription and indication system, with CRUD operations. During this course, i had the oportunity to improve my Java skills, and familiarize myself with the Spring Boot framework.",
-      googleLooker: "Google Cloud Certified - Analyze and Visualize Looker Data. This certification demonstrates my proficiency in data analysis and visualization using the Looker platform, including creating interactive dashboards, data modeling with LookML, and implementing data visualization best practices."
-    }
+  experience: {
+    eyebrow: "Career",
+    title: "Experience",
+    subtitle: "Shipping client-facing web applications, AI engineering workflows, and operational automations.",
+    cluster: {
+      role: "Software Engineer",
+      company: "Cluster",
+      location: "Florianópolis, Brazil (Remote)",
+      period: "Nov 2025 – Present",
+      highlight: "50% Faster Delivery",
+      b1: "Architected and rolled out AI-driven and agentic engineering workflows using Claude Code, custom Skills, and MCP servers integrated with internal databases and documentation — cutting project delivery time by 50%.",
+      b2: "Partnered with business and data stakeholders to build scalable React & TypeScript public-sector DataViz portals handling high-volume datasets.",
+      b3: "Engineered custom integrations between frontend interfaces, REST APIs, and the Qlik Sense analytics platform to turn complex business metrics into self-service dashboards.",
+    },
+    grpcomEng: {
+      role: "Software Engineer",
+      company: "GRPCOM",
+      location: "Cascavel, Brazil",
+      period: "Dec 2023 – May 2025",
+      highlight: "Automation & Integrations",
+      b1: "Built Python automation tools and cross-department system integrations connecting IT, journalism, and commercial/advertising workflows.",
+      b2: "Developed and maintained internal JavaScript web portals to streamline repetitive operational processes.",
+      b3: "Designed a real-time monitoring and telemetry system with C++ (Arduino) and MySQL for persistent operational data storage, alongside tier-3 support for live broadcast systems.",
+    },
+    grpcomOps: {
+      role: "Broadcast Systems Operator",
+      company: "GRPCOM",
+      location: "Cascavel, Brazil",
+      period: "Apr 2021 – Dec 2023",
+      highlight: "Mission-Critical Ops",
+      b1: "Authored Bash scripts to automate routine operational tasks and reduce manual overhead in live television news broadcasts.",
+      b2: "Collaborated directly with journalism, advertising, and engineering teams for rapid incident resolution and continuous uptime.",
+    },
   },
   projects: {
-    title: "Projects",
-    nlwConnect: {
-      title: "NLW Connect",
-      description: "A web application developed during Rocketseat's Next Level Week, focused on connecting professionals through events and networking. Implemented with Java and Spring Boot, using Docker for containerization."
+    eyebrow: "Selected Work",
+    title: "Featured Projects",
+    subtitle: "Public repositories showcasing frontend architecture, analytics dashboards, AI tooling, and backend APIs.",
+    liveDemo: "Live Demo",
+    sourceCode: "Source Code",
+    featuredBadge: "Featured · Live",
+    analytics: {
+      category: "Frontend · DataViz",
+      title: "Analytics Overview Dashboard",
+      description:
+        "Interactive analytics interface built with React 19, TypeScript, Tailwind CSS 4, Radix UI, and ECharts. Features multi-select filtering, mobile-adaptive controls, period comparison line charts, and user resolution breakdowns.",
     },
-    taskList: {
-      title: "Task List",
-      description: "A web application for task management, developed with Python, Flask, and SQLite. Allows creating, editing, and deleting tasks, with responsive interface and data persistence."
-    },
-    portfolio: {
-      title: "Personal Portfolio",
-      description: "My personal portfolio developed with Next.js, showcasing my projects, skills, and experiences. Modern and responsive design, with support for light and dark themes."
-    },
-    youtubeShorts: {
-      title: "Youtube Shorts Downloader",
-      description: "A web application that allows downloading YouTube Shorts videos, developed with React, Node.js, and the ytdl-core library. Intuitive interface and asynchronous download processing."
-    },
-    pygame: {
-      title: "Pygame Project",
-      description: "A game developed with Python and Pygame, demonstrating object-oriented programming concepts and event handling. Includes collision mechanics, scoring system, and visual effects."
+    nlwAi: {
+      category: "Full-Stack · AI / NLP",
+      title: "YouTube Shorts AI Summarizer",
+      description:
+        "Full-stack web app that extracts audio from YouTube Shorts and generates concise summaries using local NLP transformer models (@xenova/transformers) behind an Express & Node.js API.",
     },
     spark: {
-      title: "Spark Project",
-      description: "Data analysis project using Apache Spark for distributed processing. Implements transformations and analyses on large datasets, with result visualization and performance optimization."
-    }
+      category: "Data Engineering · Docker",
+      title: "Distributed Spark & HDFS Pipeline",
+      description:
+        "Containerized Apache Spark and Hadoop HDFS cluster orchestrated with Docker Compose to ingest, transform, and analyze large-scale IMDb datasets in Python.",
+    },
+    sghss: {
+      category: "Backend · Security & RBAC",
+      title: "SGHSS — Healthcare Management API",
+      description:
+        "RESTful backend built with Java 21, Spring Boot 3, Spring Security, and JWT authentication with role-based access control (Admin, Doctor, Patient), BCrypt encryption, and OpenAPI/Swagger docs.",
+    },
+    crypto: {
+      category: "Backend · FinTech Modeling",
+      title: "Crypto Wallet Manager API",
+      description:
+        "Multi-wallet REST API for tracking crypto buy/sell transactions, automated asset balance computation, transaction history, and OpenAPI documentation backed by PostgreSQL.",
+    },
   },
-  theme: {
-    dark: "Dark",
-    light: "Light"
+  stack: {
+    eyebrow: "Capabilities",
+    title: "Technical Stack",
+    subtitle: "Focused on modern full-stack delivery, AI-augmented engineering, and data-intensive interfaces.",
+    aiTitle: "AI, LLMs & Automation",
+    aiDesc: "Agentic engineering workflows, tool integrations, and business process automation.",
+    frontendTitle: "Frontend & DataViz",
+    frontendDesc: "High-performance web applications, component systems, and visual analytics.",
+    backendTitle: "Backend & Data",
+    backendDesc: "APIs, relational modeling, data pipelines, and cross-system integrations.",
+    toolingTitle: "Systems & Tooling",
+    toolingDesc: "Containers, scripting, version control, and hardware/telemetry monitoring.",
+  },
+  credentials: {
+    eyebrow: "Background",
+    title: "Education, Certifications & Languages",
+    educationTitle: "Education",
+    uninterDegree: "Systems Analysis and Development (Technologist)",
+    uninterSchool: "UNINTER · Brazil",
+    uninterPeriod: "Jul 2023 – Jan 2026 (Graduated)",
+    ceepDegree: "Technical Diploma in Electronics",
+    ceepSchool: "CEEP · Brazil",
+    ceepPeriod: "Jan 2020 – Jun 2021",
+    certsTitle: "Certifications",
+    languagesTitle: "Languages",
+    ptName: "Portuguese",
+    ptLevel: "Native",
+    enName: "English",
+    enLevel: "C2 Proficient · EF SET 81/100",
+    esName: "Spanish",
+    esLevel: "Basic",
   },
   contact: {
-    title: "Contact Me",
-    subtitle: "Feel free to reach out through any of the platforms below:",
-    email: "joao.ac1406@gmail.com",
-    linkedin: "LinkedIn Profile",
-    github: "GitHub Profile",
-    phone: "+55 (45) 99985-1704"
-  },
-  languages: {
-    title: "Languages",
-    description: "My language proficiency levels",
-    portuguese: {
-      name: "Portuguese",
-      level: "Native",
-      proficiency: 100
-    },
-    english: {
-      name: "English",
-      level: "C2",
-      proficiency: 100
-    },
-    spanish: {
-      name: "Spanish",
-      level: "A2",
-      proficiency: 20
-    }
+    eyebrow: "Let's Talk",
+    title: "Interested in working together?",
+    description:
+      "I'm open to remote Software Engineer, Frontend/Full-Stack, DataViz, and Forward Deployed Engineer opportunities (Brazil or International).",
+    copyEmail: "Copy Email",
+    copied: "Copied!",
+    whatsapp: "WhatsApp",
   },
   footer: {
-    copyright: "© {year} João Antônio Correia. All rights reserved.",
-    credits: "Made with ❤️ by João Antônio Correia."
-  }
-}; 
+    copyright: "© {year} João Antonio Correia. Built with Next.js & TypeScript.",
+  },
+};
